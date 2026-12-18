@@ -1,12 +1,10 @@
 # Métiers — BTP & Construction
 
-Outils à concevoir pour préparer et suivre les projets de construction.
-
 **Catégorie :** Logiciel  
-**Couverture :** Maçons, électriciens, architectes et conducteurs de travaux
+**Couverture :** Estimation simple de surface peinte et de volume théorique
 
-## Pistes prévues
+## Outil disponible
 
-- Devis, chantiers, matériaux et suivi d’avancement
+- `examples/peinture/` : calcul local à partir de mesures, ouvertures et rendement fourni par l’utilisateur.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+L’outil ne traite pas de structure, de sécurité, de conformité ou de devis et ne garantit pas la quantité à acheter. Voir [`ESTIMATION-PEINTURE.md`](ESTIMATION-PEINTURE.md).

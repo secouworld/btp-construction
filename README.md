@@ -1,38 +1,21 @@
 # BTP & Construction
 
-Dépôt d’amorçage pour des outils de préparation et de suivi de projets de construction. Les idées ne sont pas encore des fonctionnalités livrées.
+Outils simples de préparation et de suivi, sans calcul de structure ni conseil de sécurité.
 
-## Métiers concernés
-Maçons, électriciens, plombiers, architectes, géomètres et conducteurs de travaux.
+## Estimateur de surface peinte
 
-## Idées de projets
-- Devis et suivi des coûts.
-- Planning de chantier et suivi d’avancement.
-- Gestion documentaire, intervenants et matériaux.
+`examples/peinture/` calcule une surface nette de murs identiques et un volume théorique de peinture à partir des dimensions, ouvertures, couches et rendement que l’utilisateur saisit.
 
-## Démarrage
-Définir les rôles, les étapes de chantier et les contraintes de sécurité. Documenter les hypothèses avant de développer un prototype.
+Ouvrir `examples/peinture/index.html` directement ou lancer `python src/main.py` depuis la racine, puis visiter `http://127.0.0.1:8000/examples/peinture/`. Le serveur local n’écoute que sur `127.0.0.1`. Guide et limites : [`docs/ESTIMATION-PEINTURE.md`](docs/ESTIMATION-PEINTURE.md).
 
-Suivi central : [GITHUB_PROJECTS_SYNC.md](https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md).
-## Classement et suivi
+Ce calcul indicatif ne constitue ni un devis ni un dimensionnement de bâtiment et ne garantit pas la quantité à acheter. Utiliser les indications du produit et vérifier les mesures sur place.
 
-- **Catégorie :** Logiciel
-- **Secteur :** Métiers — BTP & Construction
-- **Lien :** https://github.com/secouworld/btp-construction
-- **Description :** Outils à concevoir pour préparer et suivre les projets de construction.
+## Ressources
 
-## Fonctionnalités prévues
+- [`RESSOURCES.md`](RESSOURCES.md) : projet libre FreeCAD; une conception CAO n’est pas une certification structurelle.
+- [`tests/paint-estimator.test.cjs`](tests/paint-estimator.test.cjs) : tests de surface, hypothèses et export.
 
-- Devis, chantiers, matériaux et suivi d’avancement
-
-## Structure
-
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
-
-## Statut
-
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+**Catégorie :** Logiciel
+**Secteur :** Métiers — BTP & Construction
+**Dépôt :** https://github.com/secouworld/btp-construction
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md

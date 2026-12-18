@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Estimation locale de surface et volume théorique de peinture, sans compte.">
+    <title>Estimateur de peinture — local</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Outil local · gratuit · sans compte</p>
+        <h1>Estimer une surface à peindre</h1>
+        <p>Calcule une surface simple et un volume théorique à partir des dimensions et du rendement inscrits sur ton produit.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="form-heading">
+        <h2 id="form-heading">Dimensions et hypothèses</h2>
+        <form id="estimate-form">
+          <label>Largeur d’un mur (m)
+            <input name="width" type="number" min="0.01" step="0.01" required>
+          </label>
+          <label>Hauteur d’un mur (m)
+            <input name="height" type="number" min="0.01" step="0.01" required>
+          </label>
+          <label>Nombre de murs identiques
+            <input name="wallCount" type="number" min="1" step="1" value="1" required>
+          </label>
+          <label>Surface totale des ouvertures (m²)
+            <input name="openingArea" type="number" min="0" step="0.01" value="0" required>
+          </label>
+          <label>Rendement du produit (m²/L)
+            <input name="coverage" type="number" min="0.01" step="0.01" required>
+          </label>
+          <label>Nombre de couches
+            <input name="coats" type="number" min="1" step="1" value="2" required>
+          </label>
+          <button type="submit">Calculer l’estimation</button>
+        </form>
+      </section>
+
+      <section id="result" class="panel result" aria-labelledby="result-heading" aria-live="polite" hidden>
+        <h2 id="result-heading">Résultat théorique</h2>
+        <p>Surface brute : <strong><span id="gross-area"></span> m²</strong></p>
+        <p>Surface nette saisie : <strong><span id="net-area"></span> m²</strong></p>
+        <p>Volume estimé (hors pertes) : <strong><span id="litres"></span> L</strong></p>
+        <button id="export-csv" class="secondary" type="button" disabled>Exporter en CSV</button>
+      </section>
+      <p id="status" role="status" aria-live="polite"></p>
+
+      <footer>
+        <p>Estimation indicative pour une surface plane uniquement. Mesurer les supports, déduire correctement les ouvertures et utiliser le rendement réel indiqué par le fabricant. Texture, absorption, outils, pertes, sous-couche et conditions de pose changent le résultat. Ce calcul ne concerne pas les structures, la résistance ou la sécurité du bâtiment; ne pas commander sur cette seule base.</p>
+      </footer>
+    </main>
+    <script src="../../src/paint-estimator.js"></script>
+    <script src="../../src/app.js"></script>
+  </body>
+</html>
