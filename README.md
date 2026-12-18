@@ -12,6 +12,7 @@ Ce calcul indicatif ne constitue ni un devis ni un dimensionnement de bâtiment 
 
 ## Ressources
 
+- [`docs/PREPARER-RENOVATION-FRANCE.md`](docs/PREPARER-RENOVATION-FRANCE.md) : étapes de préparation et sources publiques françaises.
 - [`RESSOURCES.md`](RESSOURCES.md) : projet libre FreeCAD; une conception CAO n’est pas une certification structurelle.
 - [`tests/paint-estimator.test.cjs`](tests/paint-estimator.test.cjs) : tests de surface, hypothèses et export.
 
